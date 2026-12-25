@@ -128,7 +128,7 @@ const Home: NextPage<BlogProps> = ({ allPostsData, activeProposals }) => {
               rel="noreferrer"
               href="https://bean.money/beanstalk.pdf"
               icon="/assets/icon/beanstalk.svg"
-              desc="v2.7.2 (v3.0.0 in progress)">
+              desc="v2.7.2 (update in progress)">
               Whitepaper
             </Button>
             <Button
@@ -191,9 +191,9 @@ const Home: NextPage<BlogProps> = ({ allPostsData, activeProposals }) => {
             <Button
               target="_blank"
               rel="noreferrer"
-              href="https://immunefi.com/bounty/beanstalk"
-              icon="/assets/icon/immunefi.png"
-              desc="Submit bug reports">
+              href="https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69"
+              icon="/assets/icon/bug-bounty.svg"
+              desc="Report a bug on Sherlock">
               Bug Bounty
             </Button>
             <Button
