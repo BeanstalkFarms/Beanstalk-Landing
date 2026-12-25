@@ -10,7 +10,7 @@ const Footer = () => (
       <a href="https://twitter.com/beanstalkmoney" target="_blank" rel="noreferrer">
         Twitter
       </a>
-      <a href="https://immunefi.com/bounty/beanstalk" target="_blank" rel="noreferrer">
+      <a href="https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69" target="_blank" rel="noreferrer">
         Bug Bounty
       </a>
       <a href="https://github.com/beanstalkfarms" target="_blank" rel="noreferrer" className="md:inline-block hidden">
